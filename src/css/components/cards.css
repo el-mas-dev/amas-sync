@@ -64,6 +64,12 @@
   transition: transform var(--transition-fast);
 }
 
+.stack-logo--badge {
+  padding: 0.42rem;
+  background-color: #1e293b;
+  object-fit: contain;
+}
+
 .stack-logo:hover {
   transform: translateY(-2px);
 }
