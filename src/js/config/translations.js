@@ -65,6 +65,8 @@ export const TRANSLATIONS = {
     'project.p3Desc': 'Portal alumni terpusat dengan pencarian instan multi-kriteria, filter dinamis, autentikasi aman, serta kompresi foto sisi client yang menghemat kapasitas hingga 70%.',
     'project.p4Title': 'The Wedding – Undangan Digital',
     'project.p4Desc': 'Website undangan pernikahan digital responsif dengan tampilan halaman live interaktif.',
+    'project.p5Title': 'VenYou – Platform Reservasi Venue & Lapangan Olahraga',
+    'project.p5Desc': 'Platform reservasi venue dan lapangan olahraga online dengan jadwal real-time, pembayaran VINSIA Pay, E-Tiket QR, dan email invoice berbasis Laravel 13 dan Tailwind CSS 4.',
     'project.repo': 'Repositori GitHub',
     'project.previewLabel': 'Pratinjau Live',
 
@@ -179,6 +181,8 @@ export const TRANSLATIONS = {
     'project.p3Desc': 'Centralized alumni directory featuring multi-criteria instant search, dynamic filters, secure auth, and client-side photo compression saving up to 70% storage.',
     'project.p4Title': 'The Wedding – Digital Invitation',
     'project.p4Desc': 'Responsive digital wedding invitation website with interactive live page sections.',
+    'project.p5Title': 'VenYou – Sports Venue & Court Reservation Platform',
+    'project.p5Desc': 'Online venue and sports court reservation platform with real-time scheduling, VINSIA Pay payments, QR E-Tickets, and email invoices built on Laravel 13 and Tailwind CSS 4.',
     'project.repo': 'GitHub Repo',
     'project.previewLabel': 'Live Preview',
 
