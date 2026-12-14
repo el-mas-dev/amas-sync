@@ -7,11 +7,11 @@
   background-color: var(--color-bg);
   background-image:
     radial-gradient(circle at 8% 12%, var(--color-bokeh) 0 18px, transparent 19px),
-    radial-gradient(circle at 18% 28%, var(--color-bokeh) 0 10px, transparent 11px),
+    radial-gradient(circle at 18% 28%, var(--color-orange-soft) 0 10px, transparent 11px),
     radial-gradient(circle at 88% 18%, var(--color-bokeh) 0 22px, transparent 23px),
-    radial-gradient(circle at 92% 48%, var(--color-bokeh) 0 14px, transparent 15px),
-    radial-gradient(circle at 12% 72%, var(--color-bokeh) 0 24px, transparent 25px),
-    radial-gradient(circle at 82% 84%, var(--color-bokeh) 0 16px, transparent 17px);
+    radial-gradient(circle at 92% 48%, var(--color-green-soft) 0 14px, transparent 15px),
+    radial-gradient(circle at 12% 72%, var(--color-green-soft) 0 20px, transparent 21px),
+    radial-gradient(circle at 82% 84%, var(--color-orange-soft) 0 14px, transparent 15px);
 }
 
 .app-shell {

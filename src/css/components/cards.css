@@ -24,6 +24,14 @@
   margin-bottom: var(--space-1);
 }
 
+.card:nth-child(3n + 2) .card__eyebrow {
+  color: var(--color-green);
+}
+
+.card:nth-child(3n + 3) .card__eyebrow {
+  color: var(--color-orange);
+}
+
 .card__title {
   font-size: var(--text-lg);
   margin-bottom: var(--space-2);

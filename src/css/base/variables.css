@@ -19,6 +19,10 @@
   --color-cyan: #22d3ee;
   --color-primary-soft: rgba(14, 165, 233, 0.12);
   --color-accent: #06b6d4;
+  --color-orange: #f97316;
+  --color-orange-soft: rgba(249, 115, 22, 0.14);
+  --color-green: #10b981;
+  --color-green-soft: rgba(16, 185, 129, 0.14);
   --gradient-primary: linear-gradient(135deg, #0284c7 0%, #22d3ee 100%);
   --gradient-text: linear-gradient(90deg, #0284c7 0%, #22d3ee 100%);
 
