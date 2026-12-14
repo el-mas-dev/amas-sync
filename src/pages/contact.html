@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact | Ahmad Syaifulloh (el-mas.sync)" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <title>Contact | el-mas.sync</title>
+
+  <link rel="icon" type="image/svg+xml" href="../../src/assets/icons/favicon.svg" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <script>
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem('elmasweb:theme'));
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../src/css/main.css" />
+  <script type="module" src="../../src/js/main.js"></script>
+</head>
+<body class="icy-canvas">
+  <a class="skip-link" href="#main-content" data-i18n="skip.main">Langsung ke konten utama</a>
+
+  <header class="mobile-topbar" data-header>
+    <a class="brand" href="../../index.html">el-mas<span class="brand__dot">.sync</span></a>
+    <button
+      type="button"
+      class="nav-toggle"
+      data-nav-toggle
+      aria-controls="primary-sidebar"
+      aria-expanded="false"
+      aria-label="Buka menu navigasi"
+    >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6" />
+        <line x1="3" y1="12" x2="21" y2="12" />
+        <line x1="3" y1="18" x2="21" y2="18" />
+      </svg>
+    </button>
+  </header>
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+
+  <button type="button" class="btn--icon sidebar-reopen" data-sidebar-open aria-label="Buka sidebar" title="Buka sidebar">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <line x1="3" y1="12" x2="21" y2="12" />
+      <line x1="3" y1="18" x2="21" y2="18" />
+    </svg>
+  </button>
+
+  <div class="app-shell">
+    <aside class="site-sidebar" id="primary-sidebar" data-sidebar aria-label="Navigasi utama">
+      <div class="sidebar__header">
+        <a class="brand" href="../../index.html">
+          <img class="brand__logo" src="../../src/assets/icons/favicon.svg" alt="" width="28" height="28" />
+          <span>el-mas<span class="brand__dot">.sync</span></span>
+        </a>
+        <button type="button" class="btn--icon sidebar__close" data-nav-close aria-label="Tutup sidebar" title="Tutup sidebar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="../../index.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span data-i18n="nav.home">Beranda</span></a></li>
+          <li><a class="nav-link" href="./aboutme.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span data-i18n="nav.about">Tentang</span></a></li>
+          <li><a class="nav-link" href="./stack.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span data-i18n="nav.stack">Stack</span></a></li>
+          <li><a class="nav-link" href="./project.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span data-i18n="nav.project">Proyek</span></a></li>
+          <li><a class="nav-link" href="./publikasi.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span data-i18n="nav.publications">Publikasi</span></a></li>
+          <li><a class="nav-link" href="./prestasi.html"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg><span data-i18n="nav.achievements">Prestasi</span></a></li>
+          <li><a class="nav-link" href="./contact.html" aria-current="page"><svg class="nav-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span data-i18n="nav.contact">Kontak</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__footer">
+        <button type="button" class="lang-btn" data-lang-toggle aria-label="Switch language to English">ID</button>
+        <button type="button" class="btn--icon" data-theme-toggle aria-label="Ganti tema tampilan" title="Ganti tema"></button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <main id="main-content">
+        <section class="section">
+          <div class="container">
+            <div class="experience-header">
+              <h1><span data-i18n="contact.titleStart">Hubungi</span> <span class="title-accent" data-i18n="contact.titleAccent">Saya</span></h1>
+              <p data-i18n="contact.subtitle">Wonogiri, Jawa Tengah / Domisili: Surabaya. Silakan kirim pesan atau hubungi lewat tautan berikut.</p>
+              <p style="margin-top: 0.75rem;">
+                <a href="mailto:ahmadsyaifulloh.dev@gmail.com">ahmadsyaifulloh.dev@gmail.com</a> &bull;
+                <a href="https://github.com/el-mas-dev" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+                <a href="https://www.linkedin.com/in/ahmad-syaifulloh-9536b03b7" target="_blank" rel="noopener noreferrer">LinkedIn</a> &bull;
+                <a href="https://www.instagram.com/el.mas.sync" target="_blank" rel="noopener noreferrer">Instagram</a> &bull;
+                <a href="https://www.tiktok.com/@el.mas_1" target="_blank" rel="noopener noreferrer">TikTok</a>
+              </p>
+            </div>
+
+            <form class="form-card" data-contact-form novalidate>
+              <div class="form-group">
+                <label class="form-label" for="contact-name" data-i18n="contact.nameLabel">Nama</label>
+                <input class="form-control" id="contact-name" name="name" type="text" placeholder="Nama Anda" data-i18n-placeholder="contact.namePh" required />
+                <span class="form-error" data-error-for="name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email" data-i18n="contact.emailLabel">Email</label>
+                <input class="form-control" id="contact-email" name="email" type="email" placeholder="nama@domain.com" data-i18n-placeholder="contact.emailPh" required />
+                <span class="form-error" data-error-for="email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message" data-i18n="contact.msgLabel">Pesan</label>
+                <textarea class="form-control" id="contact-message" name="message" rows="4" placeholder="Tulis pesan minimal 10 karakter" data-i18n-placeholder="contact.msgPh" required></textarea>
+                <span class="form-error" data-error-for="message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary" data-i18n="contact.submit">Kirim</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="portfolio-footer">
+        <div class="container portfolio-footer__inner">
+          <span>&copy; <span data-current-year>2026</span> Ahmad Syaifulloh (el-mas.sync). <span data-i18n="footer.rights">Hak cipta dilindungi.</span></span>
+          <nav class="portfolio-footer__links" aria-label="Footer">
+            <a href="./aboutme.html" data-i18n="nav.about">Tentang</a>
+            <a href="./project.html" data-i18n="nav.project">Proyek</a>
+            <a href="./publikasi.html" data-i18n="nav.publications">Publikasi</a>
+            <a href="./prestasi.html" data-i18n="nav.achievements">Prestasi</a>
+            <a href="./contact.html" data-i18n="nav.contact">Kontak</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

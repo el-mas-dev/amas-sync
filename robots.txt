@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amas-sync.my.id/sitemap.xml
