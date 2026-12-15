@@ -129,7 +129,7 @@ export const TRANSLATIONS = {
     'nav.publications': 'Publications',
     'nav.achievements': 'Achievements',
     'nav.contact': 'Contact',
-    'sidebar.campus': 'Informatics Engineering • Universitas Negeri Surabaya',
+    'sidebar.campus': 'Informatics Engineering • State University of Surabaya',
     'skip.main': 'Skip to main content',
     'common.details': 'View details',
     'footer.rights': 'All rights reserved.',
