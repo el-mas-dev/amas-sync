@@ -1,11 +1,11 @@
 {
-  "name": "Elmas Web Starter",
-  "short_name": "ElmasWeb",
-  "description": "Template web sederhana dengan struktur HTML, CSS, dan JavaScript yang lengkap, modular, dan siap dikembangkan.",
+  "name": "Ahmad Syaifulloh | el-mas.sync",
+  "short_name": "el-mas.sync",
+  "description": "Portofolio Ahmad Syaifulloh, Junior Full Stack Developer dan mahasiswa Teknik Informatika UNESA.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f172a",
-  "theme_color": "#2563eb",
+  "theme_color": "#0ea5e9",
   "icons": [
     {
       "src": "./src/assets/icons/favicon.svg",

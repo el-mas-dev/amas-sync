@@ -22,6 +22,15 @@ export const TRANSLATIONS = {
     'home.hero.bio': 'Ahmad Syaifulloh — Mahasiswa S1 Teknik Informatika UNESA. Fokus pada rekayasa web modern (Next.js, React, TypeScript, Python Django) dengan pengembangan berkelanjutan di bidang mobile development.',
     'home.hero.ctaProjects': 'Lihat Proyek',
     'home.hero.ctaContact': 'Hubungi Saya',
+    'faq.title': 'Pertanyaan Umum',
+    'faq.q1': "Siapa Ahmad Syaifulloh?".replace('"', "'"),
+    'faq.a1': 'Ahmad Syaifulloh (el-mas.sync) adalah mahasiswa S1 Teknik Informatika di Universitas Negeri Surabaya (UNESA) yang berfokus pada pengembangan web full stack dan aplikasi mobile. Ia berasal dari Wonogiri, Jawa Tengah, dan berdomisili di Surabaya.',
+    'faq.q2': "Teknologi apa saja yang dikuasai?".replace('"', "'"),
+    'faq.a2': 'Bahasa dan framework utama meliputi TypeScript, JavaScript, Python (Django), PHP (Laravel), Dart (Flutter), React, dan Next.js, dengan database PostgreSQL, MySQL, MongoDB, dan Supabase.',
+    'faq.q3': "Proyek apa saja yang pernah dibuat?".replace('"', "'"),
+    'faq.a3': 'Di antaranya SIMAPON (sistem informasi manajemen pesantren), LaskarSpace (papan skor digital real-time berbasis WebSockets), KitaSantri (portal alumni), The Wedding (undangan digital), dan VenYou (platform reservasi venue dan lapangan olahraga).',
+    'faq.q4': "Bagaimana cara menghubungi Ahmad Syaifulloh?".replace('"', "'"),
+    'faq.a4': 'Melalui halaman Kontak di situs ini, atau lewat GitHub, LinkedIn, Instagram, dan TikTok yang tertaut di halaman utama.',
 
     // About Me page
     'about.titleStart': 'Tentang',
@@ -140,6 +149,15 @@ export const TRANSLATIONS = {
     'home.hero.bio': 'Ahmad Syaifulloh — Informatics Engineering undergraduate at UNESA. Focused on modern web engineering (Next.js, React, TypeScript, Python Django) with ongoing mobile development experience.',
     'home.hero.ctaProjects': 'View Projects',
     'home.hero.ctaContact': 'Contact Me',
+    'faq.title': 'Frequently Asked Questions',
+    'faq.q1': 'Who is Ahmad Syaifulloh?',
+    'faq.a1': 'Ahmad Syaifulloh (el-mas.sync) is an Informatics Engineering undergraduate at State University of Surabaya (UNESA), focused on full stack web development and mobile apps. He is from Wonogiri, Central Java, and lives in Surabaya.',
+    'faq.q2': 'What technologies does he work with?',
+    'faq.a2': 'Main languages and frameworks include TypeScript, JavaScript, Python (Django), PHP (Laravel), Dart (Flutter), React, and Next.js, with PostgreSQL, MySQL, MongoDB, and Supabase databases.',
+    'faq.q3': 'What projects has he built?',
+    'faq.a3': 'Among them are SIMAPON (Islamic boarding school management system), LaskarSpace (real-time digital scoreboard built on WebSockets), KitaSantri (alumni portal), The Wedding (digital invitation), and VenYou (venue and sports field booking platform).',
+    'faq.q4': 'How can I contact Ahmad Syaifulloh?',
+    'faq.a4': 'Use the Contact page on this site, or reach out via the GitHub, LinkedIn, Instagram, and TikTok links on the homepage.',
 
     // About Me page
     'about.titleStart': 'About',

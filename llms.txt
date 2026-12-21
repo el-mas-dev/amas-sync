@@ -1,0 +1,25 @@
+# Ahmad Syaifulloh (el-mas.sync)
+
+> Portofolio Ahmad Syaifulloh, mahasiswa S1 Teknik Informatika di Universitas Negeri Surabaya (UNESA) dan Junior Full Stack Developer. Berfokus pada pengembangan web modern (Next.js, React, TypeScript, Django) dan aplikasi mobile (Flutter).
+
+Situs ini tersedia dalam Bahasa Indonesia (default) dan Bahasa Inggris (tombol ID/EN).
+
+## Halaman utama
+
+- [Beranda](https://amas-sync.my.id/): Profil singkat, tautan sosial media, dan tech stack utama.
+- [Tentang](https://amas-sync.my.id/src/pages/aboutme.html): Latar belakang pendidikan (UNESA, asal Wonogiri, domisili Surabaya) dan pengalaman.
+- [Proyek](https://amas-sync.my.id/src/pages/project.html): SIMAPON (sistem informasi manajemen pesantren), LaskarSpace (papan skor real-time via WebSockets), KitaSantri (portal alumni), The Wedding (undangan digital), dan VenYou (reservasi venue dan lapangan olahraga).
+- [Stack](https://amas-sync.my.id/src/pages/stack.html): Bahasa pemrograman, frontend, backend, database, dan tools yang digunakan.
+- [Prestasi](https://amas-sync.my.id/src/pages/prestasi.html): P2MW GoHerba dan Sertifikasi Google for Education.
+- [Kontak](https://amas-sync.my.id/src/pages/contact.html): Cara menghubungi dan tautan profil (GitHub, LinkedIn, Instagram, TikTok).
+
+## Tautan profil
+
+- [GitHub](https://github.com/el-mas-dev)
+- [LinkedIn](https://www.linkedin.com/in/ahmad-syaifulloh-9536b03b7)
+- [Instagram](https://www.instagram.com/el.mas.sync)
+- [TikTok](https://www.tiktok.com/@el.mas_1)
+
+## Sitemap
+
+- [sitemap.xml](https://amas-sync.my.id/sitemap.xml)

@@ -27,7 +27,7 @@ export function initEffects() {
 
     const fillEl = loader.querySelector('[data-intro-fill]');
     const pctEl = loader.querySelector('[data-intro-pct]');
-    const duration = 5000;
+    const duration = 1200;
     const start = performance.now();
 
     const tick = (now) => {
