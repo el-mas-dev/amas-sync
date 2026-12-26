@@ -78,6 +78,8 @@ export const TRANSLATIONS = {
     'project.p4Desc': 'Website undangan pernikahan digital responsif dengan tampilan halaman live interaktif.',
     'project.p5Title': 'VenYou – Platform Reservasi Venue & Lapangan Olahraga',
     'project.p5Desc': 'Platform reservasi venue dan lapangan olahraga online dengan jadwal real-time, pembayaran VINSIA Pay, E-Tiket QR, dan email invoice berbasis Laravel 13 dan Tailwind CSS 4.',
+    'project.p6Title': 'Arunika – Latihan Kesiapsiagaan Bencana Sekolah',
+    'project.p6Desc': 'Karya Ariffansyah untuk IT RUSH 2026 (Web Development, Mitigasi Bencana dan Perubahan Iklim). Berisi latihan evakuasi di sekolah 3D, gladi ruang di atas denah sekolah, dan dasbor kesiapan sekolah untuk siswa, guru, kepala sekolah, dan pemerintah daerah.',
     'project.repo': 'Repositori GitHub',
     'project.previewLabel': 'Pratinjau Live',
 
@@ -205,6 +207,8 @@ export const TRANSLATIONS = {
     'project.p4Desc': 'Responsive digital wedding invitation website with interactive live page sections.',
     'project.p5Title': 'VenYou – Sports Venue & Court Reservation Platform',
     'project.p5Desc': 'Online venue and sports court reservation platform with real-time scheduling, VINSIA Pay payments, QR E-Tickets, and email invoices built on Laravel 13 and Tailwind CSS 4.',
+    'project.p6Title': 'Arunika – School Disaster Preparedness Training',
+    'project.p6Desc': 'Built by Ariffansyah for IT RUSH 2026 (Web Development, Disaster Mitigation and Climate Change). Includes 3D school evacuation drills, tabletop exercises on school floor plans, and a readiness dashboard for students, teachers, school principals, and local government.',
     'project.repo': 'GitHub Repo',
     'project.previewLabel': 'Live Preview',
 
