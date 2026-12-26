@@ -25,6 +25,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Pemeriksaan sebelum deploy
+        run: node scripts/check.mjs
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:

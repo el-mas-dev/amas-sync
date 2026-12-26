@@ -32,6 +32,14 @@ Konvensi pesan commit:
 
 Peringatan `LF will be replaced by CRLF` dari git adalah pengaturan line ending di Windows dan **tidak berbahaya**.
 
+Sebelum push, jalankan juga pemeriksaan lokal:
+
+```bash
+node scripts/check.mjs
+```
+
+Pemeriksaan ini juga dijalankan otomatis di workflow sebelum deploy. Ia memeriksa terjemahan `data-i18n` di kedua bahasa, JSON-LD, referensi file, import JS, manifest, dan sitemap.
+
 ## 3. Pantau deploy
 
 Setelah push, workflow berjalan otomatis (biasanya 1–2 menit).
@@ -79,6 +87,7 @@ Push ini juga memicu deploy ulang dengan isi yang sudah dikembalikan.
 | Deploy tidak jalan setelah push | Pastikan push ke `main`, bukan cabang lain. Cek tab Actions. |
 | Situs tidak berubah | Cache browser. Gunakan Ctrl+F5 atau incognito. |
 | Domain tidak terbuka | Cek **Settings → Pages**: domain kustom terverifikasi dan **Enforce HTTPS** aktif. |
+| Deploy gagal di langkah **Pemeriksaan sebelum deploy** | Jalankan `node scripts/check.mjs` di folder proyek untuk melihat daftar masalahnya, perbaiki, lalu push lagi. |
 | Gambar tidak tampil | Cek nama file di HTML sama persis (huruf besar/kecil) dengan file di `src/assets`. |
 
 ## 8. Catatan
