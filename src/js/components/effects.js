@@ -1,6 +1,7 @@
 import { qsa, qs } from '../utils/dom.js';
 import { showToast } from './modal.js';
 import { getCurrentLang } from './i18n.js';
+import { onScroll } from '../utils/scroll.js';
 
 /**
  * Menginisialisasi scroll reveal (IntersectionObserver), scroll progress bar,
@@ -97,7 +98,7 @@ export function initEffects() {
   };
 
   syncScrollUI();
-  window.addEventListener('scroll', syncScrollUI, { passive: true });
+  onScroll(syncScrollUI);
   window.addEventListener('resize', syncScrollUI, { passive: true });
 
   backTopBtn.addEventListener('click', () => {

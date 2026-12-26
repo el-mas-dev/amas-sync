@@ -1,6 +1,7 @@
 import { APP_CONFIG } from '../config/constants.js';
 import { qs, qsa } from '../utils/dom.js';
 import { storage } from '../utils/storage.js';
+import { onScroll } from '../utils/scroll.js';
 
 const MOBILE_QUERY = '(max-width: 980px)';
 
@@ -20,7 +21,7 @@ export function initNavbar() {
       topbar.classList.toggle('is-scrolled', window.scrollY > 8);
     };
     syncScrollState();
-    window.addEventListener('scroll', syncScrollState, { passive: true });
+    onScroll(syncScrollState);
   }
 
   if (!sidebar) return;

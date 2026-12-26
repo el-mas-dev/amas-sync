@@ -70,6 +70,20 @@ for (const file of jsFiles) {
   }
 }
 
+// 4b. url() dan @import di CSS harus ada di disk
+const cssFiles = await walk(path.join(ROOT, 'src/css'), (f) => f.endsWith('.css'));
+for (const file of cssFiles) {
+  const css = await readFile(file, 'utf8');
+  for (const m of css.matchAll(/url\(\s*['"]?([^'")\s]+)['"]?\s*\)|@import\s+url\(\s*['"]?([^'")\s]+)['"]?\s*\)/g)) {
+    const ref = m[1] || m[2];
+    if (/^(https?:|data:|#)/.test(ref)) continue;
+    const clean = ref.split('#')[0].split('?')[0];
+    if (!clean) continue;
+    const target = path.resolve(path.dirname(file), clean);
+    if (!existsSync(target)) fail(rel(file), `url() tidak ditemukan: ${ref}`);
+  }
+}
+
 // 5. Manifest dan sitemap
 try { JSON.parse(await readFile(path.join(ROOT, 'manifest.webmanifest'), 'utf8')); }
 catch (e) { fail('manifest.webmanifest', `JSON tidak valid: ${e.message}`); }
